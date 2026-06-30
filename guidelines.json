@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2025-01-01",
+  "sourceCredit": "Ministry of Health & Family Welfare, Government of India",
+  "sourceUrl": "https://clinicalestablishments.mohfw.gov.in/en/standard-treatment-guidelines",
+  "categories": [
+    {
+      "id": "general-medical",
+      "title": "General Medical Specialties",
+      "sortOrder": 1
+    },
+    {
+      "id": "other-conditions",
+      "title": "Other Medical Conditions",
+      "sortOrder": 2
+    },
+    {
+      "id": "national-health-programmes",
+      "title": "National Health Programmes",
+      "sortOrder": 3
+    },
+    {
+      "id": "ayush",
+      "title": "AYUSH",
+      "sortOrder": 4
+    }
+  ],
+  "programmes": [
+    { "id": "rntcp",            "title": "Revised National Tuberculosis Control Programme",                                          "shortTitle": "RNTCP" },
+    { "id": "nmhp",             "title": "National Mental Health Programme",                                                         "shortTitle": "NMHP" },
+    { "id": "nppcd",            "title": "National Programme for Prevention and Control of Deafness",                                "shortTitle": "NPPCD" },
+    { "id": "oral-health",      "title": "National Oral Health Programme",                                                           "shortTitle": "Oral Health" },
+    { "id": "nlep",             "title": "National Leprosy Eradication Programme",                                                   "shortTitle": "NLEP" },
+    { "id": "nacp",             "title": "National AIDS Control Programme",                                                          "shortTitle": "NACP" },
+    { "id": "nvbdcp",           "title": "National Vector Borne Disease Control Programme",                                          "shortTitle": "NVBDCP" },
+    { "id": "npcb",             "title": "National Programme for Control of Blindness",                                              "shortTitle": "NPCB" },
+    { "id": "nppmbi",           "title": "National Programme for Prevention and Management of Burn Injuries",                        "shortTitle": "NPPMBI" },
+    { "id": "npcdcs",           "title": "National Programme for Prevention and Control of Cancer, Diabetes, CVD and Stroke",        "shortTitle": "NPCDCS" },
+    { "id": "nrcp",             "title": "National Rabies Control Programme",                                                        "shortTitle": "NRCP" },
+    { "id": "leptospirosis",    "title": "Programme for Prevention and Control of Leptospirosis",                                    "shortTitle": "Leptospirosis" },
+    { "id": "ams",              "title": "Antimicrobial Stewardship Programme",                                                      "shortTitle": "AMS" },
+    { "id": "nvhcp",            "title": "National Viral Hepatitis Control Programme",                                               "shortTitle": "NVHCP" }
+  ],
+  "guidelines": [
+    {
+      "id": "cardiovascular-diseases",
+      "title": "Cardiovascular Diseases",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Cardiology",
+      "tags": ["cardiology", "heart", "cardiac", "MI", "angina", "CHF", "ECG", "coronary", "arrhythmia", "heart failure", "hypertension"],
+      "searchKeywords": "myocardial infarction heart attack chest pain dyspnoea CCU coronary artery disease palpitation bradycardia tachycardia valvular",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/3811.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "critical-care",
+      "title": "Critical Care",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Critical Care",
+      "tags": ["ICU", "ventilator", "sepsis", "shock", "critical care", "intensive care", "ARDS"],
+      "searchKeywords": "mechanical ventilation intubation vasopressor septic shock multiorgan failure ARDS acute respiratory distress",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5821.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "gastroenterological-diseases",
+      "title": "Gastroenterological Diseases",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Gastroenterology",
+      "tags": ["gastroenterology", "GI", "stomach", "intestine", "liver", "bowel", "IBD", "peptic ulcer", "GERD"],
+      "searchKeywords": "acid reflux Crohn colitis diarrhoea vomiting jaundice cirrhosis portal hypertension GI bleed pancreatitis",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/9721.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "obstetrics-gynaecology",
+      "title": "Obstetrics and Gynaecology",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Obstetrics & Gynaecology",
+      "tags": ["obstetrics", "gynaecology", "pregnancy", "delivery", "maternal", "antenatal", "postnatal", "caesarean"],
+      "searchKeywords": "ANC PNC labour PROM eclampsia preeclampsia PPH APH fibroids PCOS menstrual infertility",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/4571.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "haemodialysis",
+      "title": "Haemodialysis",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Nephrology",
+      "tags": ["dialysis", "kidney", "renal", "CKD", "ESRD", "haemodialysis", "nephrology"],
+      "searchKeywords": "chronic kidney disease end stage renal failure AV fistula dialyser creatinine urea electrolytes",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/358.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "ophthalmology",
+      "title": "Ophthalmology",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Ophthalmology",
+      "tags": ["eye", "vision", "cataract", "glaucoma", "retina", "ophthalmology", "cornea", "IOL"],
+      "searchKeywords": "cataract extraction intraocular lens retinal detachment uveitis conjunctivitis diabetic retinopathy macular degeneration",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/6251.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "ent",
+      "title": "ENT",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "ENT",
+      "tags": ["ear", "nose", "throat", "ENT", "hearing", "tonsil", "larynx", "otitis", "rhinitis"],
+      "searchKeywords": "otitis media tonsillitis adenoids epistaxis vocal cord laryngitis stridor hearing loss tympanoplasty",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/4251.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "orthopaedics",
+      "title": "Orthopaedics",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Orthopaedics",
+      "tags": ["bone", "fracture", "joint", "orthopaedics", "trauma", "spine", "arthritis", "musculoskeletal"],
+      "searchKeywords": "fracture dislocation tendon ligament disc prolapse IVDP scoliosis hip knee replacement casting POP plaster",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/8611.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "medicine-respiratory",
+      "title": "Medicine — Respiratory Conditions",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Pulmonology",
+      "tags": ["respiratory", "lung", "asthma", "COPD", "pneumonia", "pulmonary", "breathing", "chest"],
+      "searchKeywords": "bronchial asthma COPD ILD pleural effusion pneumothorax haemoptysis pulmonary fibrosis sleep apnoea spirometry inhaler",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/3261.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "medicine-non-respiratory",
+      "title": "Medicine — Non-Respiratory Conditions",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Internal Medicine",
+      "tags": ["medicine", "internal medicine", "diabetes", "thyroid", "fever", "anaemia"],
+      "searchKeywords": "anaemia pyrexia unknown origin PUO hyponatraemia hyperglycaemia hypothyroidism hyperthyroidism autoimmune rheumatoid lupus",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/8721.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "paediatrics",
+      "title": "Paediatrics and Paediatric Surgery",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Paediatrics",
+      "tags": ["children", "paediatrics", "neonatal", "infant", "child", "newborn", "pediatric surgery"],
+      "searchKeywords": "febrile seizure dehydration diarrhoea malnutrition growth failure congenital anomaly intussusception appendicitis children",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/891.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "general-surgery",
+      "title": "General Surgery",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "General Surgery",
+      "tags": ["surgery", "appendix", "hernia", "gallbladder", "thyroid surgery", "bowel", "laparoscopy"],
+      "searchKeywords": "appendicitis cholecystectomy thyroidectomy inguinal hernia bowel obstruction peritonitis abscess wound",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/6191.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "interventional-radiology",
+      "title": "Interventional Radiology",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Radiology",
+      "tags": ["radiology", "imaging", "angiography", "catheter", "stent", "vascular", "IR"],
+      "searchKeywords": "angioplasty PTCA embolisation TACE TIPS biopsies drain nephrostomy biliary drainage fluoroscopy",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/2281.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "oncology",
+      "title": "Oncology",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Oncology",
+      "tags": ["cancer", "tumour", "chemotherapy", "radiation", "oncology", "malignancy", "carcinoma"],
+      "searchKeywords": "breast cancer cervical cancer colorectal lung cancer lymphoma leukaemia radiotherapy palliative care staging biopsy",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/2611.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "organ-transplant-liver",
+      "title": "Organ Transplant — Liver",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Transplant Surgery",
+      "tags": ["liver transplant", "organ transplant", "hepatic", "cirrhosis", "ESLD", "transplant"],
+      "searchKeywords": "living donor deceased donor immunosuppression tacrolimus rejection hepatic failure MELD score LDLT DDLT",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/1511.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "urology",
+      "title": "Urology",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Urology",
+      "tags": ["kidney stone", "UTI", "bladder", "prostate", "urology", "BPH", "renal calculi"],
+      "searchKeywords": "nephrolithiasis urolithiasis ESWL PCNL ureteroscopy BPH TURP urinary incontinence haematuria bladder tumour",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/9471.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "laboratory-medicine",
+      "title": "Laboratory Medicine",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Laboratory Medicine",
+      "tags": ["laboratory", "pathology", "blood test", "CBC", "investigations", "diagnostics", "lab"],
+      "searchKeywords": "haematology biochemistry microbiology blood culture sensitivity serology coagulation LFT KFT TFT",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/6491.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "gi-surgery",
+      "title": "GI Surgery",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "GI Surgery",
+      "tags": ["GI surgery", "gastrointestinal", "colorectal", "stomach surgery", "intestinal", "oesophagus"],
+      "searchKeywords": "gastrectomy colectomy oesophagectomy Whipple pancreatectomy stoma colostomy ileostomy rectal cancer",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/2101.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "neurology",
+      "title": "Neurology",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Neurology",
+      "tags": ["neuro", "stroke", "seizure", "Parkinson", "dementia", "neuropathy", "headache", "meningitis"],
+      "searchKeywords": "CVA TIA ischaemic haemorrhagic epilepsy Parkinsonism migraine Guillain Barre GBS multiple sclerosis thrombolysis",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/1621.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "endocrinology",
+      "title": "Endocrinology",
+      "categoryId": "general-medical",
+      "programmeId": null,
+      "specialty": "Endocrinology",
+      "tags": ["diabetes", "thyroid", "adrenal", "hormone", "endocrine", "insulin", "hypothyroid", "hyperthyroid"],
+      "searchKeywords": "type 1 type 2 DM HbA1c hypothyroidism hyperthyroidism Cushing Addison pituitary adrenal pheochromocytoma osteoporosis",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/3601.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "major-trauma",
+      "title": "Major Trauma",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Emergency Medicine",
+      "tags": ["trauma", "injury", "accident", "RTA", "road accident", "ATLS", "emergency", "polytrauma"],
+      "searchKeywords": "primary survey secondary survey ABCDE resuscitation haemorrhage control C-spine cervical immobilisation Glasgow coma scale",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/9451.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/7241.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "hypertension",
+      "title": "Hypertension",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Medicine",
+      "tags": ["hypertension", "HTN", "blood pressure", "BP", "systolic", "antihypertensive", "amlodipine"],
+      "searchKeywords": "systolic diastolic stage 1 stage 2 amlodipine atenolol enalapril losartan hydrochlorothiazide white coat resistant hypertension",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5191.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/6591.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "alcohol-dependence",
+      "title": "Alcohol Dependence",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Psychiatry",
+      "tags": ["alcohol", "de-addiction", "substance abuse", "dependence", "withdrawal", "liver", "CAGE"],
+      "searchKeywords": "alcohol use disorder AUD withdrawal delirium tremens disulfiram naltrexone acamprosate CAGE AUDIT detoxification",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/7661.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/8291.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "dry-eye-disease",
+      "title": "Dry Eye Disease",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Ophthalmology",
+      "tags": ["dry eye", "eye drops", "tear", "keratoconjunctivitis", "ocular surface"],
+      "searchKeywords": "artificial tears lubricant Schirmer test ocular surface disease meibomian gland dysfunction cyclosporine",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/6411.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/3921.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "snake-bite",
+      "title": "Snake-bite",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Emergency Medicine",
+      "tags": ["snake", "snakebite", "venom", "antivenom", "ASV", "envenomation", "cobra", "viper", "krait"],
+      "searchKeywords": "anti-snake venom ASV polyvalent neurotoxic cytotoxic haemotoxic necrosis fang marks coagulopathy ptosis",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/3941.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5341.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "diabetic-foot",
+      "title": "Diabetic Foot",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Medicine",
+      "tags": ["diabetic foot", "ulcer", "wound", "gangrene", "neuropathy", "diabetes", "Wagner"],
+      "searchKeywords": "diabetic foot ulcer Wagner classification peripheral neuropathy ischaemia osteomyelitis debridement amputation offloading",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5381.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/9761.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "ari-children",
+      "title": "Acute Respiratory Infection in Children",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Paediatrics",
+      "tags": ["ARI", "children", "pneumonia", "respiratory", "cough", "fever", "IMCI"],
+      "searchKeywords": "IMCI pneumonia fast breathing chest indrawing stridor wheezing bronchiolitis nebulisation oxygen",
+      "documents": [
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/4671.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "recurrent-spontaneous-abortion",
+      "title": "Recurrent Spontaneous Abortion",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Obstetrics & Gynaecology",
+      "tags": ["abortion", "miscarriage", "RSA", "pregnancy loss", "obstetrics", "recurrent"],
+      "searchKeywords": "recurrent pregnancy loss antiphospholipid syndrome thrombophilia chromosomal uterine septum progesterone heparin",
+      "documents": [
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/3361.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "sinusitis-adults",
+      "title": "Sinusitis in Adults",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "ENT",
+      "tags": ["sinusitis", "sinus", "nasal", "ENT", "rhinosinusitis", "maxillary", "frontal"],
+      "searchKeywords": "acute chronic sinusitis FESS endoscopic sinus surgery decongestant saline nasal corticosteroid antibiotic maxillary",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/4221.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "low-birth-weight",
+      "title": "Feeding of Low Birth Weight Babies",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Neonatology",
+      "tags": ["LBW", "premature", "neonatal", "feeding", "breast milk", "NICU", "preterm"],
+      "searchKeywords": "low birth weight preterm expressed breast milk EBM kangaroo mother care KMC gavage nasogastric tube NEC",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/8361.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/8521.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "neonatal-jaundice",
+      "title": "Neonatal Jaundice",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Neonatology",
+      "tags": ["jaundice", "newborn", "bilirubin", "phototherapy", "neonatal", "hyperbilirubinemia"],
+      "searchKeywords": "neonatal hyperbilirubinemia phototherapy exchange transfusion serum bilirubin kernicterus physiological pathological",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/8591.pdf",
+          "isExternal": false
+        },
+        {
+          "type": "quick_reference",
+          "label": "Quick Reference",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5461.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "osteoarthritis-knee",
+      "title": "Osteoarthritis Knee",
+      "categoryId": "other-conditions",
+      "programmeId": null,
+      "specialty": "Orthopaedics",
+      "tags": ["osteoarthritis", "knee", "joint pain", "OA", "arthroplasty", "NSAID", "physiotherapy"],
+      "searchKeywords": "knee pain Kellgren Lawrence X-ray joint space narrowing total knee replacement TKR viscosupplementation physiotherapy",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/31911.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "tb-standards",
+      "title": "Standards for TB Care in India",
+      "categoryId": "national-health-programmes",
+      "programmeId": "rntcp",
+      "specialty": "Pulmonology",
+      "tags": ["TB", "tuberculosis", "RNTCP", "DOTS", "sputum", "AFB", "MDR-TB", "NIKSHAY"],
+      "searchKeywords": "Mycobacterium tuberculosis DOTS DOTS-Plus MDR XDR isoniazid rifampicin pyrazinamide ethambutol sputum smear culture",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/93.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "tb-technical-operational",
+      "title": "Technical and Operational Guidelines for TB Control in India 2016",
+      "categoryId": "national-health-programmes",
+      "programmeId": "rntcp",
+      "specialty": "Pulmonology",
+      "tags": ["TB", "tuberculosis", "RNTCP", "operational", "DOTS", "NSP"],
+      "searchKeywords": "national strategic plan tuberculosis programme management microbiological diagnosis drug susceptibility testing",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://tbcindia.gov.in/index1.php?lang=1&level=2&sublinkid=4573&lid=3177",
+          "isExternal": true
+        }
+      ]
+    },
+    {
+      "id": "common-mental-disorders",
+      "title": "Management of Common Mental Disorders",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nmhp",
+      "specialty": "Psychiatry",
+      "tags": ["mental health", "depression", "anxiety", "psychosis", "psychiatric", "NMHP"],
+      "searchKeywords": "depression anxiety OCD PTSD schizophrenia bipolar antidepressant antipsychotic counselling CBT psychotherapy",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/606.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "ear-conditions",
+      "title": "Management of Common Ear Conditions",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nppcd",
+      "specialty": "ENT",
+      "tags": ["ear", "hearing loss", "deafness", "otitis media", "wax", "tinnitus", "NPPCD"],
+      "searchKeywords": "sensorineural conductive hearing loss CSOM ASOM myringoplasty audiogram pure tone audiometry wax impaction",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/290.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "dental-caries",
+      "title": "Dental Caries and Periodontitis",
+      "categoryId": "national-health-programmes",
+      "programmeId": "oral-health",
+      "specialty": "Dentistry",
+      "tags": ["dental", "caries", "tooth decay", "periodontitis", "gum disease", "oral health"],
+      "searchKeywords": "tooth decay plaque calculus scaling root planing restoration filling pulpitis endodontics extraction periodontal",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/475.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "fluorosis",
+      "title": "Prevention and Control of Fluorosis",
+      "categoryId": "national-health-programmes",
+      "programmeId": "oral-health",
+      "specialty": "Dentistry",
+      "tags": ["fluorosis", "fluoride", "teeth", "dental", "water quality", "endemic"],
+      "searchKeywords": "dental fluorosis skeletal fluorosis endemic fluoride excess water defluoridation mottling enamel",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/9711.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "leprosy-training",
+      "title": "Training Manual for Medical Officer — Leprosy",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nlep",
+      "specialty": "Dermatology",
+      "tags": ["leprosy", "Hansen's disease", "NLEP", "MDT", "skin", "nerve", "dermatology"],
+      "searchKeywords": "Hansen disease Mycobacterium leprae multibacillary paucibacillary dapsone rifampicin clofazimine MDT nerve damage",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/50.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "leprosy-disability",
+      "title": "Disability Prevention and Medical Rehabilitation — Leprosy",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nlep",
+      "specialty": "Dermatology",
+      "tags": ["leprosy", "disability", "rehabilitation", "deformity", "POD", "claw hand"],
+      "searchKeywords": "grade 1 grade 2 disability prevention of disability POD claw hand lagophthalmos foot drop physiotherapy",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/516.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "rti-sti",
+      "title": "Prevention, Management and Control of RTI and STI",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nacp",
+      "specialty": "Infectious Disease",
+      "tags": ["RTI", "STI", "HIV", "sexually transmitted", "reproductive tract", "AIDS", "NACP"],
+      "searchKeywords": "gonorrhoea syphilis chlamydia herpes genital ulcer vaginal discharge syndromic management condom ICTC",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/448.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "aes-je",
+      "title": "Acute Encephalitis Syndrome / Japanese Encephalitis",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nvbdcp",
+      "specialty": "Neurology",
+      "tags": ["AES", "Japanese encephalitis", "JE", "brain fever", "encephalitis", "vector borne"],
+      "searchKeywords": "acute encephalitis syndrome JE virus seizure altered consciousness coma vector borne mosquito Culex vaccination",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5041.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "malaria",
+      "title": "Diagnosis and Treatment of Malaria",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nvbdcp",
+      "specialty": "Infectious Disease",
+      "tags": ["malaria", "Plasmodium", "chloroquine", "artemisinin", "ACT", "falciparum", "vivax"],
+      "searchKeywords": "Plasmodium falciparum vivax malariae ovale RDT peripheral smear ACT chloroquine primaquine artemether lumefantrine",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/892.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "filariasis",
+      "title": "Filariasis Control and Elimination in India",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nvbdcp",
+      "specialty": "Infectious Disease",
+      "tags": ["filariasis", "lymphedema", "elephantiasis", "DEC", "MDA", "Wuchereria"],
+      "searchKeywords": "lymphatic filariasis Wuchereria bancrofti Culex microfilaria DEC diethylcarbamazine MDA mass drug administration",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5021.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "chikungunya",
+      "title": "Chikungunya Fever",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nvbdcp",
+      "specialty": "Infectious Disease",
+      "tags": ["chikungunya", "viral fever", "arthralgia", "vector borne", "Aedes", "joint pain"],
+      "searchKeywords": "Chikungunya virus Aedes aegypti albopictus rash joint pain arthralgia fever paracetamol NSAIDs supportive care",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/155.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "kala-azar",
+      "title": "Kala-Azar Elimination",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nvbdcp",
+      "specialty": "Infectious Disease",
+      "tags": ["kala-azar", "visceral leishmaniasis", "sandfly", "amphotericin", "miltefosine", "Leishmania"],
+      "searchKeywords": "visceral leishmaniasis VL Leishmania donovani Phlebotomus sandfly splenomegaly liposomal amphotericin miltefosine",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/7051.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "eye-surgery-precautions",
+      "title": "Pre/Post-operative Precautions for Eye Surgery",
+      "categoryId": "national-health-programmes",
+      "programmeId": "npcb",
+      "specialty": "Ophthalmology",
+      "tags": ["eye surgery", "cataract surgery", "IOL", "preoperative", "postoperative", "blindness"],
+      "searchKeywords": "cataract ECCE phacoemulsification IOL intraocular lens preoperative checklist postoperative follow-up corneal graft",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/5801.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "burn-injuries",
+      "title": "Prevention and Management of Burn Injuries",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nppmbi",
+      "specialty": "Surgery",
+      "tags": ["burns", "thermal injury", "wound care", "skin graft", "escharotomy", "infection"],
+      "searchKeywords": "rule of nines TBSA total body surface area first aid fluid resuscitation Parkland formula skin graft dressing",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/520.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "npcdcs-manual",
+      "title": "Manual for Medical Officer — Cancer, Diabetes, CVD and Stroke",
+      "categoryId": "national-health-programmes",
+      "programmeId": "npcdcs",
+      "specialty": "Preventive Medicine",
+      "tags": ["NCD", "non-communicable disease", "cancer screening", "diabetes", "cardiovascular", "stroke", "NPCDCS"],
+      "searchKeywords": "non-communicable disease cancer screening diabetes cardiovascular disease stroke prevention early detection",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/58.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "rabies",
+      "title": "National Guidelines on Rabies Prophylaxis",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nrcp",
+      "specialty": "Emergency Medicine",
+      "tags": ["rabies", "animal bite", "dog bite", "post-exposure prophylaxis", "PEP", "ARV", "HDCV"],
+      "searchKeywords": "rabies virus animal bite dog bite category I II III wound washing ARV PEP ERIG HRIG vaccine",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/238.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "leptospirosis",
+      "title": "Diagnosis, Case Management, Prevention and Control of Leptospirosis",
+      "categoryId": "national-health-programmes",
+      "programmeId": "leptospirosis",
+      "specialty": "Infectious Disease",
+      "tags": ["leptospirosis", "Weil's disease", "jaundice", "rodent", "zoonosis", "doxycycline"],
+      "searchKeywords": "Leptospira icterohaemorrhagiae rat urine waterlogged flooded doxycycline penicillin Weil syndrome renal failure jaundice",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/919.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "antimicrobial-stewardship",
+      "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+      "categoryId": "national-health-programmes",
+      "programmeId": "ams",
+      "specialty": "Infectious Disease",
+      "tags": ["antibiotic", "antimicrobial", "stewardship", "resistance", "AMR", "infection", "drug resistance"],
+      "searchKeywords": "antibiotic stewardship antimicrobial resistance AMR empirical therapy culture sensitivity beta-lactam carbapenem vancomycin ESKAPE",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/86111.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "viral-hepatitis",
+      "title": "National Guidelines for Diagnosis and Management of Viral Hepatitis",
+      "categoryId": "national-health-programmes",
+      "programmeId": "nvhcp",
+      "specialty": "Gastroenterology",
+      "tags": ["hepatitis", "Hep B", "Hep C", "HCV", "HBV", "liver", "viral hepatitis", "jaundice"],
+      "searchKeywords": "hepatitis A B C D E HBsAg anti-HCV cirrhosis tenofovir entecavir sofosbuvir DAA antiviral liver function",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/3591.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "ayurveda",
+      "title": "Ayurveda Standard Treatment Guidelines",
+      "categoryId": "ayush",
+      "programmeId": null,
+      "specialty": "Ayurveda",
+      "tags": ["Ayurveda", "traditional medicine", "AYUSH", "herbal", "panchakarma"],
+      "searchKeywords": "ayurvedic doshas vata pitta kapha panchakarma rasayana herbs formulations classical",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/6391.pdf",
+          "isExternal": false
+        }
+      ]
+    },
+    {
+      "id": "siddha",
+      "title": "Siddha Standard Treatment Guidelines (Draft)",
+      "categoryId": "ayush",
+      "programmeId": null,
+      "specialty": "Siddha",
+      "tags": ["Siddha", "traditional medicine", "AYUSH", "South Indian", "draft"],
+      "searchKeywords": "Siddha medicine Tamil traditional system tridosha mukkutram herbs minerals formulations",
+      "documents": [
+        {
+          "type": "full",
+          "label": "Full Guidelines",
+          "url": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/2501.pdf",
+          "isExternal": false
+        }
+      ]
+    }
+  ]
+}
